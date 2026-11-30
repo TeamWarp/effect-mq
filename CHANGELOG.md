@@ -4,7 +4,7 @@ All notable changes to `effect-mq`. Versions follow 0.x semver: **minor
 bumps may break** (the `JobStore` driver contract in particular); patch
 bumps are additive.
 
-## Unreleased
+## 0.8.0 — 2026-11-29
 
 - **Effect 4 stable** — peer ranges move from `>=4.0.0-rc <5` to `^4.0.4`
   for `effect`, `@effect/sql-pg` (Postgres), and `@effect/vitest`

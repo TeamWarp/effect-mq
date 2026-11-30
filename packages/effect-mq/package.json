@@ -1,6 +1,6 @@
 {
   "name": "effect-mq",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Effect-native background jobs: schema-first definitions, storage-agnostic queue core, worker runtime, and a Postgres store through drizzle.",
   "license": "MIT",
   "author": "Adam Rankin",
@@ -49,7 +49,7 @@
   "peerDependencies": {
     "@effect/sql-pg": "^4.0.4",
     "@effect/vitest": "^4.0.4",
-    "drizzle-orm": ">=1.0.0-rc <2",
+    "drizzle-orm": ">=1.0.0-rc.5 <2",
     "effect": "^4.0.4"
   },
   "peerDependenciesMeta": {
