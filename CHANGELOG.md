@@ -4,6 +4,11 @@ All notable changes to `effect-mq`. Versions follow 0.x semver: **minor
 bumps may break** (the `JobStore` driver contract in particular); patch
 bumps are additive.
 
+## 0.7.1 — 2026-11-29
+
+- No library changes. Republishes the package so the npm README carries
+  the maintained-by-Warp callout.
+
 ## 0.7.0 — 2026-08-25
 
 - **List ordering** — `list` gains `orderBy` (`enqueuedAt` | `runAt` |

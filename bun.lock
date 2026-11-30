@@ -45,7 +45,7 @@
     },
     "packages/effect-mq": {
       "name": "effect-mq",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "devDependencies": {
         "@effect/platform-node": "catalog:",
         "@effect/sql-pg": "catalog:",
